@@ -12,3 +12,4 @@
 <img width="101" height="99" alt="Sanofi Purple" src="https://github.com/user-attachments/assets/096577c8-4d5c-4c32-9ba6-beedd1a57bb1" />
 <img width="233" height="233" alt="Squared Arrow Down" src="https://github.com/user-attachments/assets/0f3f6270-88ed-42c3-a0c3-a1eac8a17cc9" />
 <img width="421" height="421" alt="Squared Arrow Up" src="https://github.com/user-attachments/assets/19cdcb21-29a5-4b0d-b33b-83482fcf527c" />
+<img width="100" height="99" alt="Grey" src="https://github.com/user-attachments/assets/3636d022-957c-499e-a432-c0fb928a2485" />
